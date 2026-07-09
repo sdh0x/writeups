@@ -1,4 +1,4 @@
-## Stop Polluting Your Standard Output in Go
+## You are polluting Your Standard Output ( stdout ) in Go
 
 Using `fmt.Println` for error handling isnt a practical way, especially in linux or unix based systems.
 
